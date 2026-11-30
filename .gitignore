@@ -1,0 +1,23 @@
+
+# Dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+.manus-logs/
+
+# Local data
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
